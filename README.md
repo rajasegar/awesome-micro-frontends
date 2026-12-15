@@ -123,6 +123,7 @@ Hoping to keep this list updated as much as possible, any new links through PRs 
 - [Micro Frontends in Action](https://medium.com/swlh/micro-frontends-in-action-221d4ed81c35)
 - [How to build your first Micro Frontend with SSR in minutes](https://levelup.gitconnected.com/how-to-build-your-first-micro-frontend-with-ssr-in-minutes-95cd57788529)
 - [You probably don't need a micro-frontend](https://blog.scottlogic.com/2021/02/17/probably-dont-need-microfrontends.html)
+- [Micro-Frontends with Next.js: a chapter-by-chapter guide](https://kadhar.dev/blog/when-micro-frontends-are-worth-it)
 
 ## Videos
 - [Micro-Frontends Antipatterns](https://www.youtube.com/watch?v=7qQQUcG9fqo) - Talk by Luca Mezzalira in CityJS conference 2022.
@@ -236,6 +237,7 @@ Hoping to keep this list updated as much as possible, any new links through PRs 
 - [React Single SPA](https://github.com/react-microfrontends)
 - [Vue Single SPA](https://github.com/vue-microfrontends)
 - [Piral](https://github.com/piral-samples)
+- [Buffet: Next.js host loading independently deployed React remotes at runtime](https://github.com/kadharmfn/buffet)
 
 
 ## Podcasts
